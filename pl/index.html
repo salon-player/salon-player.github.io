@@ -92,10 +92,11 @@
   <section id="funkcje">
     <div class="wrap">
       <div class="intro"><h2>Ty wybierasz, co zagra dalej</h2></div>
-      <div class="grid">
+      <div class="grid four">
         <div class="card"><h3>Znajdź utwór</h3><p>Wpisz tytuł lub wykonawcę albo wklej link z YouTube do utworu, albumu lub playlisty.</p></div>
         <div class="card"><h3>Ułóż kolejkę</h3><p>Dodaj utwór na koniec lub ustaw go jako następny. Przeciągaj utwory, żeby zmienić kolejność. Przy każdym zobaczysz przewidywaną godzinę rozpoczęcia.</p></div>
-        <div class="card"><h3>Wróć do swojej muzyki</h3><p>Po zamknięciu aplikacji kolejka czeka na następny raz. Salon zapisuje ją wraz z historią odtwarzania na Twoim komputerze.</p></div>
+        <div class="card"><h3>Wróć do swojej muzyki</h3><p>Po zamknięciu aplikacji kolejka czeka na następny raz, a przerwany utwór gra dalej od miejsca, w którym przerwano. Salon zapisuje kolejkę wraz z historią odtwarzania na Twoim komputerze.</p></div>
+        <div class="card"><h3>Steruj w tle</h3><p>Pauzuj, przełączaj i cofaj utwory klawiszami multimedialnymi albo z systemowego panelu multimediów. Powiadomienie pokaże każdy nowy utwór.</p></div>
       </div>
       <figure class="shot">
         <img class="for-dark" src="/assets/img/screens/main-pl.jpg" loading="lazy" width="1600" height="1013" alt="Okno Salonu z wynikami wyszukiwania, kolejką utworów i wyborem wyjścia dźwięku">
@@ -155,7 +156,7 @@
         <div><dt>Czy muszę zakładać konto?</dt><dd>Nie. Publicznych utworów i playlist z YouTube możesz słuchać bez logowania.</dd></div>
         <div><dt>Jak Salon blokuje reklamy?</dt><dd>Wbudowany uBlock Origin filtruje reklamy z YouTube. Skuteczność zależy od zmian w YouTube i aktualności filtrów.</dd></div>
         <div><dt>Czy Salon śledzi, czego słucham?</dt><dd>Salon nie wysyła autorowi historii słuchania ani danych o korzystaniu z aplikacji. YouTube otrzymuje zapytania o wyszukiwanie i odtwarzanie oraz Twój adres IP. <a href="/pl/privacy/">Polityka prywatności</a>.</dd></div>
-        <div><dt>Jak go odinstalować?</dt><dd>Usuń rozpakowany katalog oraz katalog ustawień <code>Salon</code> (<code>%APPDATA%\Salon</code> w Windows, <code>~/.config/Salon</code> w Linuksie).</dd></div>
+        <div><dt>Jak go odinstalować?</dt><dd>Usuń rozpakowany katalog oraz katalogi <code>salon-player</code>: <code>%APPDATA%\salon-player</code> i <code>%LOCALAPPDATA%\salon-player</code> w Windows; <code>~/.config/salon-player</code>, <code>~/.local/state/salon-player</code> i <code>~/.cache/salon-player</code> w Linuksie. Znajdziesz je też w oknie ustawień.</dd></div>
         <div><dt>Gdzie jest kod źródłowy?</dt><dd>W serwisie <a href="https://github.com/salon-player/salon">GitHub</a>, na licencji GNU AGPL v3.0. Zgłoszenia i poprawki są mile widziane.</dd></div>
       </dl>
     </div>

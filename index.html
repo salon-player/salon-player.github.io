@@ -99,10 +99,11 @@
   <section id="features">
     <div class="wrap">
       <div class="intro"><h2>What plays next? You choose.</h2></div>
-      <div class="grid">
+      <div class="grid four">
         <div class="card"><h3>Find a track</h3><p>Search by title or artist, or paste a YouTube link to open a track, album or playlist.</p></div>
         <div class="card"><h3>Change the order</h3><p>Play a song next, add it to the end or drag it into place. See when each track will start.</p></div>
-        <div class="card"><h3>Keep your queue</h3><p>Close Salon and your queue will be there when you return. Your queue and listening history stay on your computer.</p></div>
+        <div class="card"><h3>Keep your queue</h3><p>Close Salon and your queue will be there when you return, and an interrupted piece continues where it stopped. Your queue and listening history stay on your computer.</p></div>
+        <div class="card"><h3>Control it in the background</h3><p>Pause, skip or go back with your keyboard's media keys or the system's media controls. A notification shows each new piece.</p></div>
       </div>
       <figure class="shot">
         <img class="for-dark" src="/assets/img/screens/main-en.jpg" loading="lazy" width="1600" height="1013" alt="Salon showing YouTube search results, the play queue and the selected audio output">
@@ -162,7 +163,7 @@
         <div><dt>Do I need an account?</dt><dd>No. You can play public YouTube tracks and playlists without signing in.</dd></div>
         <div><dt>How does Salon block ads?</dt><dd>Salon includes uBlock Origin to filter YouTube ads. How well it works depends on YouTube and the current filters.</dd></div>
         <div><dt>Does Salon track my listening?</dt><dd>Salon sends no listening history or telemetry to its author. YouTube receives your searches and playback requests, including your IP address. <a href="/privacy/">Privacy policy</a>.</dd></div>
-        <div><dt>How do I uninstall it?</dt><dd>Delete the unpacked folder and the <code>Salon</code> settings folder (<code>%APPDATA%\Salon</code> on Windows, <code>~/.config/Salon</code> on Linux).</dd></div>
+        <div><dt>How do I uninstall it?</dt><dd>Delete the unpacked folder and the <code>salon-player</code> folders: <code>%APPDATA%\salon-player</code> and <code>%LOCALAPPDATA%\salon-player</code> on Windows; <code>~/.config/salon-player</code>, <code>~/.local/state/salon-player</code> and <code>~/.cache/salon-player</code> on Linux. The settings window lists them too.</dd></div>
         <div><dt>Where is the source code?</dt><dd>On <a href="https://github.com/salon-player/salon">GitHub</a>, under the GNU AGPL v3.0. Issues and pull requests are welcome.</dd></div>
       </dl>
     </div>
