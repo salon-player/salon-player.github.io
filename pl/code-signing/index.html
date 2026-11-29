@@ -34,6 +34,7 @@
 <h1>Code signing policy</h1>
 <p lang="en">Free code signing provided by <a href="https://about.signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</p>
 <p>Bezpłatne podpisywanie kodu zapewnia SignPath.io, a certyfikat wystawia SignPath Foundation. Podpisywanie wydań dla Windows przez SignPath Foundation jest w trakcie uruchamiania. Do tego czasu wersje dla Windows nie są podpisane; każde wydanie zawiera sumy SHA-256 w pliku <code>SHA256SUMS.txt</code>.</p>
+<p>SignPath podpisuje tylko programy dla Windows. Aplikacja na macOS ma podpis ad-hoc i nie jest poświadczona przez Apple, więc macOS raz poprosi o zgodę w <i>Ustawieniach systemowych → Prywatność i ochrona</i>. Silnik Helium w jej środku zachowuje podpis swojego wydawcy.</p>
 <h2>Co jest podpisywane</h2>
 <ul>
   <li>Wyłącznie plik <code>Salon.exe</code> zbudowany przez <a href="https://github.com/salon-player/salon/actions/workflows/build.yml">workflow GitHub Actions</a> repozytorium <a href="https://github.com/salon-player/salon">salon-player/salon</a> z kodu źródłowego tego repozytorium.</li>

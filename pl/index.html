@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salon – playlisty z YouTube bez reklam na komputerze lub amplitunerze Yamaha</title>
-<meta name="description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.">
+<meta name="description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows, macOS i Linuksa.">
 <link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="canonical" href="https://salon-player.github.io/pl/">
@@ -17,7 +17,7 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://salon-player.github.io/pl/">
 <meta property="og:title" content="Salon – playlisty z YouTube bez reklam na komputerze lub amplitunerze Yamaha">
-<meta property="og:description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.">
+<meta property="og:description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows, macOS i Linuksa.">
 <meta property="og:image" content="https://salon-player.github.io/assets/img/salon-playlists-pl.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Odtwarzacz Salon na Windows i Linuksa. Obok amplituner i kolumna.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Salon – playlisty z YouTube bez reklam na komputerze lub amplitunerze Yamaha">
-<meta name="twitter:description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.">
+<meta name="twitter:description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows, macOS i Linuksa.">
 <meta name="twitter:image" content="https://salon-player.github.io/assets/img/salon-playlists-pl.jpg">
 <meta name="twitter:image:alt" content="Odtwarzacz Salon na Windows i Linuksa. Obok amplituner i kolumna.">
 <link rel="apple-touch-icon" href="/assets/img/icon-512.png">
@@ -36,10 +36,11 @@
   "@id": "https://salon-player.github.io/#salon",
   "name": "Salon",
   "url": "https://salon-player.github.io/pl/",
-  "description": "Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.",
+  "description": "Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows, macOS i Linuksa.",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": [
     "Windows",
+    "macOS",
     "Linux"
   ],
   "inLanguage": [
@@ -75,15 +76,27 @@
   <div class="hero wrap">
     <div class="hero-layout">
       <div>
-        <p class="eyebrow">Darmowy odtwarzacz na Windows i Linuksa</p>
+        <p class="eyebrow">Darmowy odtwarzacz na Windows, macOS i Linuksa</p>
         <h1>Twoje playlisty bez reklam.</h1>
         <p class="lead">Wklej link do playlisty z YouTube i słuchaj na głośnikach komputera. Masz amplituner Yamaha? Po <a href="#yamaha">pierwszej konfiguracji</a> kliknij <b>Graj od początku</b>. Salon wybudzi amplituner i odtworzy na nim Twoją playlistę.</p>
         <p class="privacy-line">Bez konta. Salon nie śledzi tego, czego słuchasz.</p>
         <div class="cta">
-          <a class="button primary" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Pobierz na Windows</a>
-          <a class="button" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Pobierz na Linuksa</a>
+          <div class="download" data-download>
+            <a class="button primary download-main" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">
+              <span class="download-text"><b>Pobierz</b><small data-download-for>na Windows</small></span>
+            </a>
+            <details class="download-more">
+              <summary class="button primary" aria-label="Inne systemy" title="Inne systemy"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+              <ul class="download-menu">
+                <li><a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip" data-os="windows" data-for="na Windows"><svg class="os-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 2.6 6.6 1.8v5.5H1zM7.4 1.7 15 .6v6.7H7.4zM1 8.1h5.6v5.5L1 12.8zM7.4 8.1H15v6.8l-7.6-1.1z" fill="currentColor"/></svg><span class="os-label"><span class="os-name">Windows<span class="os-badge" hidden>Wykryto</span></span><small>Windows 10 i 11, 64-bit</small></span><code class="os-ext">.zip</code></a></li>
+                <li><a href="https://github.com/salon-player/salon/releases/latest/download/Salon-macOS-arm64.zip" data-os="mac-arm" data-for="na macOS"><svg class="os-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.2 1c.1.9-.3 1.8-.8 2.4-.6.6-1.4 1.1-2.2 1-.1-.9.3-1.8.8-2.3.6-.7 1.5-1.1 2.2-1.1zM13.6 11.4c-.3.8-.5 1.1-.9 1.8-.6.9-1.4 2-2.4 2-.9 0-1.1-.6-2.3-.6s-1.5.6-2.3.6c-1 0-1.7-1-2.3-1.9C1.7 10.9 1.5 8 2.5 6.5c.7-1.1 1.8-1.7 2.8-1.7 1.1 0 1.7.6 2.6.6.8 0 1.4-.6 2.6-.6.9 0 1.9.5 2.6 1.4-2.3 1.3-1.9 4.6.5 5.2z" fill="currentColor"/></svg><span class="os-label"><span class="os-name">macOS · Apple Silicon<span class="os-badge" hidden>Wykryto</span></span><small>M1 i nowsze, macOS 12+</small></span><code class="os-ext">.zip</code></a></li>
+                <li><a href="https://github.com/salon-player/salon/releases/latest/download/Salon-macOS-x64.zip" data-os="mac-intel" data-for="na macOS (Intel)"><svg class="os-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.2 1c.1.9-.3 1.8-.8 2.4-.6.6-1.4 1.1-2.2 1-.1-.9.3-1.8.8-2.3.6-.7 1.5-1.1 2.2-1.1zM13.6 11.4c-.3.8-.5 1.1-.9 1.8-.6.9-1.4 2-2.4 2-.9 0-1.1-.6-2.3-.6s-1.5.6-2.3.6c-1 0-1.7-1-2.3-1.9C1.7 10.9 1.5 8 2.5 6.5c.7-1.1 1.8-1.7 2.8-1.7 1.1 0 1.7.6 2.6.6.8 0 1.4-.6 2.6-.6.9 0 1.9.5 2.6 1.4-2.3 1.3-1.9 4.6.5 5.2z" fill="currentColor"/></svg><span class="os-label"><span class="os-name">macOS · Intel<span class="os-badge" hidden>Wykryto</span></span><small>Starsze Maki, macOS 12+</small></span><code class="os-ext">.zip</code></a></li>
+                <li><a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz" data-os="linux" data-for="na Linuksa"><svg class="os-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .8c-1.9 0-2.9 1.5-2.9 3.4 0 1 .2 1.7-.4 2.6C3.8 8.1 2.9 9.6 3 11.3c-.6.3-1.4.7-1.2 1.4.2.8 1.4.6 2 1.2.6.7 1.6 1.4 2.6.8.5-.3.6-.8 1.6-.8s1.1.5 1.6.8c1 .6 2-.1 2.6-.8.6-.6 1.8-.4 2-1.2.2-.7-.6-1.1-1.2-1.4.1-1.7-.8-3.2-1.7-4.5-.6-.9-.4-1.6-.4-2.6C10.9 2.3 9.9.8 8 .8zm0 5.5c1.3 0 2.4 2 2.4 4.1 0 1.5-1 2.4-2.4 2.4s-2.4-.9-2.4-2.4c0-2.1 1.1-4.1 2.4-4.1zM6.9 2.9c.3 0 .5.3.5.7s-.2.7-.5.7-.5-.3-.5-.7.2-.7.5-.7zm2.2 0c.3 0 .5.3.5.7s-.2.7-.5.7-.5-.3-.5-.7.2-.7.5-.7z" fill="currentColor" fill-rule="evenodd"/></svg><span class="os-label"><span class="os-name">Linux<span class="os-badge" hidden>Wykryto</span></span><small>x86-64</small></span><code class="os-ext">.tar.gz</code></a></li>
+              </ul>
+            </details>
+          </div>
         </div>
-        <p class="release" data-latest="Wersja {v} · {date} · 64-bit">Najnowsze wydanie w serwisie GitHub · 64-bit</p>
+        <p class="release" data-latest="Wersja {v} · {date}">Najnowsze wydanie w serwisie GitHub</p>
       </div>
       <img class="hero-photo" src="/assets/img/receiver.webp" width="1200" height="675" fetchpriority="high" alt="">
     </div>
@@ -122,11 +135,11 @@
       <div>
         <h2>Pobierz i uruchom</h2>
         <ol class="steps">
-          <li><span><b>Pobierz</b> paczkę na <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Windows</a> albo <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Linuksa</a> i rozpakuj cały katalog.</span></li>
-          <li><span><b>Uruchom</b> <code>Salon.exe</code> w Windows albo <code>./Salon</code> w Linuksie. Katalogi <code>engine</code> i <code>bridge</code> muszą zostać obok programu.</span></li>
+          <li><span><b>Pobierz</b> paczkę na <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Windows</a>, macOS (<a href="https://github.com/salon-player/salon/releases/latest/download/Salon-macOS-arm64.zip">Apple Silicon</a> albo <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-macOS-x64.zip">Intel</a>) lub <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Linuksa</a> i rozpakuj ją.</span></li>
+          <li><span><b>Uruchom</b> <code>Salon.exe</code> w Windows albo <code>./Salon</code> w Linuksie; katalogi <code>engine</code> i <code>bridge</code> muszą zostać obok programu. Na Macu przenieś <code>Salon.app</code> do Aplikacji i otwórz go.</span></li>
           <li><span>W polu <b>Wyjście</b> wybierz <b>Głośniki laptopa</b>. Wyszukaj utwór albo wklej link do playlisty z YouTube.</span></li>
         </ol>
-        <p class="note">Dopóki wersja dla Windows nie jest podpisana cyfrowo, SmartScreen może ostrzec przed nieznaną aplikacją: wybierz <i>Więcej informacji</i> i <i>Uruchom mimo to</i>. Sumy kontrolne są w pliku <code>SHA256SUMS.txt</code> przy każdym <a href="https://github.com/salon-player/salon/releases">wydaniu</a>. Zobacz <a href="/pl/code-signing/">zasady podpisywania kodu (code signing policy)</a>.</p>
+        <p class="note">Dopóki wersja dla Windows nie jest podpisana cyfrowo, SmartScreen może ostrzec przed nieznaną aplikacją: wybierz <i>Więcej informacji</i> i <i>Uruchom mimo to</i>. Aplikacja na Maca nie jest też poświadczona przez Apple, więc za pierwszym razem macOS ją zablokuje: otwórz <i>Ustawienia systemowe → Prywatność i ochrona</i> i wybierz <i>Otwórz mimo to</i>. Sumy kontrolne są w pliku <code>SHA256SUMS.txt</code> przy każdym <a href="https://github.com/salon-player/salon/releases">wydaniu</a>. Zobacz <a href="/pl/code-signing/">zasady podpisywania kodu (code signing policy)</a>.</p>
       </div>
       <figure class="shot" style="margin:0">
         <img src="/assets/img/screens/welcome-pl.jpg" width="1600" height="1013" alt="Pole wyszukiwania na ekranie startowym Salonu" loading="lazy">
@@ -156,7 +169,7 @@
         <div><dt>Czy muszę zakładać konto?</dt><dd>Nie. Publicznych utworów i playlist z YouTube możesz słuchać bez logowania.</dd></div>
         <div><dt>Jak Salon blokuje reklamy?</dt><dd>Wbudowany uBlock Origin filtruje reklamy z YouTube. Skuteczność zależy od zmian w YouTube i aktualności filtrów.</dd></div>
         <div><dt>Czy Salon śledzi, czego słucham?</dt><dd>Salon nie wysyła autorowi historii słuchania ani danych o korzystaniu z aplikacji. YouTube otrzymuje zapytania o wyszukiwanie i odtwarzanie oraz Twój adres IP. <a href="/pl/privacy/">Polityka prywatności</a>.</dd></div>
-        <div><dt>Jak go odinstalować?</dt><dd>Usuń rozpakowany katalog oraz katalogi <code>salon-player</code>: <code>%APPDATA%\salon-player</code> i <code>%LOCALAPPDATA%\salon-player</code> w Windows; <code>~/.config/salon-player</code>, <code>~/.local/state/salon-player</code> i <code>~/.cache/salon-player</code> w Linuksie. Znajdziesz je też w oknie ustawień. W Windows Salon rejestruje też swoje powiadomienia w kluczu rejestru <code>HKCU\Software\Classes\AppUserModelId\SalonPlayer</code>; usuń także go.</dd></div>
+        <div><dt>Jak go odinstalować?</dt><dd>Usuń rozpakowany katalog oraz katalogi <code>salon-player</code>: <code>%APPDATA%\salon-player</code> i <code>%LOCALAPPDATA%\salon-player</code> w Windows; <code>~/.config/salon-player</code>, <code>~/.local/state/salon-player</code> i <code>~/.cache/salon-player</code> w Linuksie. Na Macu usuń <code>Salon.app</code>, <code>~/Library/Application Support/salon-player</code> i <code>~/Library/Caches/salon-player</code>. Katalogi znajdziesz też w oknie ustawień. W Windows Salon rejestruje też swoje powiadomienia w kluczu rejestru <code>HKCU\Software\Classes\AppUserModelId\SalonPlayer</code>; usuń także go.</dd></div>
         <div><dt>Gdzie jest kod źródłowy?</dt><dd>W serwisie <a href="https://github.com/salon-player/salon">GitHub</a>, na licencji GNU AGPL v3.0. Zgłoszenia i poprawki są mile widziane.</dd></div>
       </dl>
     </div>

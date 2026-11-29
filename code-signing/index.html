@@ -34,6 +34,7 @@
 <h1>Code signing policy</h1>
 <p>Free code signing provided by <a href="https://about.signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</p>
 <p>The signing of Windows releases through SignPath Foundation is being set up. Until it is in place, Windows builds are unsigned; every release lists SHA-256 checksums in <code>SHA256SUMS.txt</code>.</p>
+<p>SignPath signs Windows programs only. The macOS app carries an ad-hoc signature and is not notarised by Apple, so macOS asks you to allow it once under <i>System Settings → Privacy &amp; Security</i>. The Helium engine inside it keeps its publisher’s signature.</p>
 <h2>What is signed</h2>
 <ul>
   <li>Only <code>Salon.exe</code> built by the <a href="https://github.com/salon-player/salon/actions/workflows/build.yml">GitHub Actions workflow</a> of the <a href="https://github.com/salon-player/salon">salon-player/salon</a> repository, from the source code in that repository.</li>
