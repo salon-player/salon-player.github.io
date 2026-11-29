@@ -3,17 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salon – spokojny odtwarzacz muzyki do salonu</title>
-<meta name="description" content="Salon wyszukuje muzykę na YouTube, prowadzi kolejkę słuchania i gra ją na laptopie albo przesyła do amplitunera Yamaha. Darmowy i otwarty, na Windows i Linuksa.">
+<title>Salon – playlisty z YouTube bez reklam na komputerze lub amplitunerze Yamaha</title>
+<meta name="description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.">
 <link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="canonical" href="https://salon-player.github.io/pl/">
 <link rel="alternate" hreflang="en" href="https://salon-player.github.io/">
 <link rel="alternate" hreflang="pl" href="https://salon-player.github.io/pl/">
 <link rel="alternate" hreflang="x-default" href="https://salon-player.github.io/">
-<meta property="og:title" content="Salon – spokojny odtwarzacz muzyki do salonu">
-<meta property="og:description" content="Wyszukiwanie na YouTube, kolejka słuchania z przeglądem i przesyłanie muzyki do amplitunera Yamaha.">
-<meta property="og:image" content="https://salon-player.github.io/assets/img/banner.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Salon">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://salon-player.github.io/pl/">
+<meta property="og:title" content="Salon – playlisty z YouTube bez reklam na komputerze lub amplitunerze Yamaha">
+<meta property="og:description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.">
+<meta property="og:image" content="https://salon-player.github.io/assets/img/salon-playlists-pl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Odtwarzacz Salon na Windows i Linuksa. Obok amplituner i kolumna.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salon – playlisty z YouTube bez reklam na komputerze lub amplitunerze Yamaha">
+<meta name="twitter:description" content="Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.">
+<meta name="twitter:image" content="https://salon-player.github.io/assets/img/salon-playlists-pl.jpg">
+<meta name="twitter:image:alt" content="Odtwarzacz Salon na Windows i Linuksa. Obok amplituner i kolumna.">
+<link rel="apple-touch-icon" href="/assets/img/icon-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://salon-player.github.io/#salon",
+  "name": "Salon",
+  "url": "https://salon-player.github.io/pl/",
+  "description": "Słuchaj playlist z YouTube bez reklam na głośnikach komputera lub amplitunerze Yamaha. Salon wybudzi go, gdy włączysz playlistę. Za darmo na Windows i Linuksa.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": [
+    "Windows",
+    "Linux"
+  ],
+  "inLanguage": [
+    "en",
+    "pl"
+  ],
+  "image": "https://salon-player.github.io/assets/img/salon-playlists-pl.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PLN"
+  },
+  "downloadUrl": "https://github.com/salon-player/salon/releases/latest"
+}
+</script>
 </head>
 <body>
 <header class="top">
@@ -32,46 +73,45 @@
 
 <main>
   <div class="hero wrap">
-    <p class="eyebrow">Darmowy · Otwarty · Windows i Linux</p>
-    <h1>Spokojna muzyka do&nbsp;salonu.</h1>
-    <p class="lead">Salon wyszukuje muzykę na YouTube, prowadzi kolejkę słuchania i gra ją na laptopie albo przesyła do amplitunera Yamaha. Powstał z myślą o muzyce klasycznej, jazzie i innym niespiesznym słuchaniu.</p>
-    <div class="cta">
-      <a class="button primary" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Pobierz na Windows</a>
-      <a class="button" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Pobierz na Linuksa</a>
+    <div class="hero-layout">
+      <div>
+        <p class="eyebrow">Darmowy odtwarzacz na Windows i Linuksa</p>
+        <h1>Twoje playlisty bez reklam.</h1>
+        <p class="lead">Wklej link do playlisty z YouTube i słuchaj na głośnikach komputera. Masz amplituner Yamaha? Po <a href="#yamaha">pierwszej konfiguracji</a> kliknij <b>Graj od początku</b>. Salon wybudzi amplituner i odtworzy na nim Twoją playlistę.</p>
+        <p class="privacy-line">Bez konta. Salon nie śledzi tego, czego słuchasz.</p>
+        <div class="cta">
+          <a class="button primary" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Pobierz na Windows</a>
+          <a class="button" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Pobierz na Linuksa</a>
+        </div>
+        <p class="release" data-latest="Wersja {v} · {date} · 64-bit">Najnowsze wydanie w serwisie GitHub · 64-bit</p>
+      </div>
+      <img class="hero-photo" src="/assets/img/receiver.webp" width="1200" height="675" fetchpriority="high" alt="">
     </div>
-    <p class="release" data-latest="Wersja {v} · {date} · 64-bit">Najnowsze wydanie w serwisie GitHub · 64-bit</p>
-    <figure class="shot">
-      <img class="for-dark" src="/assets/img/screens/main-pl.jpg" width="1600" height="1013" alt="Salon: po lewej wyniki wyszukiwania nokturnów Chopina, po prawej kolejka z przeglądem, na dole pasek odtwarzania">
-      <img class="for-light" src="/assets/img/screens/main-light-pl.jpg" width="1600" height="1013" alt="Salon w jasnym motywie">
-      <figcaption>Po lewej wyszukiwanie, po prawej kolejka i jej przegląd, na dole odtwarzanie.</figcaption>
-    </figure>
   </div>
 
   <section id="funkcje">
     <div class="wrap">
-      <div class="intro">
-        <h2>Wszystko na wieczór słuchania</h2>
-        <p class="muted">Bez układania playlist z wyprzedzeniem i bez reklam między częściami utworu. Szukasz, dodajesz do kolejki, słuchasz.</p>
-      </div>
+      <div class="intro"><h2>Ty wybierasz, co zagra dalej</h2></div>
       <div class="grid">
-        <div class="card"><h3>Wyszukiwanie dla słuchacza</h3><p>Wpisz kompozytora, utwór albo wykonawcę. Zawęź wyniki do długich form powyżej 20 minut albo do całych albumów i playlist. Wklejony link YouTube otwiera się od razu.</p></div>
-        <div class="card"><h3>Czytelna kolejka</h3><p>Przy każdym utworze widać, o której się zacznie. Przegląd pokazuje łączny czas, godzinę zakończenia, najdłuższy utwór, powtórzenia i kanały, z których pochodzi muzyka.</p></div>
-        <div class="card"><h3>Teraz, jako następny albo później</h3><p>Trzy przyciski przy każdym wyniku. Kolejność zmienisz przeciąganiem, możesz też przetasować lub powtarzać. Kolejka i historia zostają na następny raz.</p></div>
-        <div class="card"><h3>Yamaha sama się budzi</h3><p>Salon znajduje amplituner w sieci domowej, wybudza go i przesyła dźwięk przez DLNA jednym ciągłym strumieniem, więc utwory następują po sobie bez ponownego łączenia.</p></div>
-        <div class="card"><h3>Bez przeszkadzajek</h3><p>YouTube gra we własnym silniku Helium z uBlock Origin, w zminimalizowanym oknie odtwarzacza. Twoja przeglądarka i ustawienia dźwięku w systemie pozostają bez zmian.</p></div>
-        <div class="card"><h3>Prywatny i przenośny</h3><p>Bez konta, bez telemetrii, bez instalacji. Rozpakuj i uruchom. Motyw ciemny, jasny albo automatyczny, po polsku lub po angielsku.</p></div>
+        <div class="card"><h3>Znajdź utwór</h3><p>Wpisz tytuł lub wykonawcę albo wklej link z YouTube do utworu, albumu lub playlisty.</p></div>
+        <div class="card"><h3>Ułóż kolejkę</h3><p>Dodaj utwór na koniec lub ustaw go jako następny. Przeciągaj utwory, żeby zmienić kolejność. Przy każdym zobaczysz przewidywaną godzinę rozpoczęcia.</p></div>
+        <div class="card"><h3>Wróć do swojej muzyki</h3><p>Po zamknięciu aplikacji kolejka czeka na następny raz. Salon zapisuje ją wraz z historią odtwarzania na Twoim komputerze.</p></div>
       </div>
+      <figure class="shot">
+        <img class="for-dark" src="/assets/img/screens/main-pl.jpg" loading="lazy" width="1600" height="1013" alt="Okno Salonu z wynikami wyszukiwania, kolejką utworów i wyborem wyjścia dźwięku">
+        <img class="for-light" src="/assets/img/screens/main-light-pl.jpg" loading="lazy" width="1600" height="1013" alt="Salon w jasnym motywie">
+      </figure>
     </div>
   </section>
 
   <section>
     <div class="wrap split">
       <div>
-        <h2>Całe albumy, po kolei</h2>
-        <p class="muted">Wyszukaj albumy i playlisty, otwórz wybrany i zagraj od początku albo dodaj go na koniec kolejki. W sam raz na suity, symfonie i kompletne nagrania.</p>
+        <h2>Włącz całą playlistę</h2>
+        <p class="muted">Otwórz playlistę i kliknij <b>Graj od początku</b>, żeby posłuchać wszystkich utworów po kolei. Już coś gra? Kliknij <b>Dodaj wszystkie</b>, a playlista trafi na koniec kolejki.</p>
       </div>
       <figure class="shot" style="margin:0">
-        <img src="/assets/img/screens/album-pl.jpg" width="1600" height="1013" alt="Album suit wiolonczelowych Bacha otwarty w Salonie, z przyciskami Graj od początku i Dodaj wszystkie" loading="lazy">
+        <img src="/assets/img/screens/album-pl.jpg" width="1600" height="1013" alt="Widok playlisty z przyciskami Graj od początku i Dodaj wszystkie" loading="lazy">
       </figure>
     </div>
   </section>
@@ -83,12 +123,12 @@
         <ol class="steps">
           <li><span><b>Pobierz</b> paczkę na <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Windows</a> albo <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Linuksa</a> i rozpakuj cały katalog.</span></li>
           <li><span><b>Uruchom</b> <code>Salon.exe</code> w Windows albo <code>./Salon</code> w Linuksie. Katalogi <code>engine</code> i <code>bridge</code> muszą zostać obok programu.</span></li>
-          <li><span><b>Wyszukaj</b> coś do posłuchania i naciśnij Enter. Najpierw spróbuj na głośnikach laptopa.</span></li>
+          <li><span>W polu <b>Wyjście</b> wybierz <b>Głośniki laptopa</b>. Wyszukaj utwór albo wklej link do playlisty z YouTube.</span></li>
         </ol>
         <p class="note">Dopóki wersja dla Windows nie jest podpisana cyfrowo, SmartScreen może ostrzec przed nieznaną aplikacją: wybierz <i>Więcej informacji</i> i <i>Uruchom mimo to</i>. Sumy kontrolne są w pliku <code>SHA256SUMS.txt</code> przy każdym <a href="https://github.com/salon-player/salon/releases">wydaniu</a>. Zobacz <a href="/pl/code-signing/">zasady podpisywania kodu (code signing policy)</a>.</p>
       </div>
       <figure class="shot" style="margin:0">
-        <img src="/assets/img/screens/welcome-pl.jpg" width="1600" height="1013" alt="Salon po uruchomieniu: pole wyszukiwania z propozycjami na spokojny wieczór" loading="lazy">
+        <img src="/assets/img/screens/welcome-pl.jpg" width="1600" height="1013" alt="Pole wyszukiwania na ekranie startowym Salonu" loading="lazy">
       </figure>
     </div>
   </section>
@@ -96,14 +136,14 @@
   <section id="yamaha">
     <div class="wrap">
       <div class="intro">
-        <h2>Połączenie z amplitunerem Yamaha</h2>
-        <p class="muted">Salon sprawdzono z modelem RX-V481. Rozmawia z amplitunerem przez DLNA, tak jak opisuje to instrukcja.</p>
+        <h2>Połącz Yamahę za pierwszym razem</h2>
+        <p class="muted">Salon może wybudzić amplituner Yamaha obsługujący odtwarzanie przez DLNA i funkcję Network Standby. Sprawdziliśmy to na modelu RX-V481.</p>
       </div>
       <ol class="steps">
-        <li><span><b>Ta sama sieć.</b> Podłącz laptop i amplituner do tej samej sieci domowej.</span></li>
-        <li><span><b>Na amplitunerze</b> włącz <i>Setup → Network → Network Standby → On</i> oraz <i>DMC Control → Enable</i>.</span></li>
-        <li><span><b>Szukaj w sieci</b> w Salonie przy włączonym amplitunerze i wybierz go jako wyjście. Salon go zapamięta i następnym razem sam wybudzi.</span></li>
-        <li><span><b>Zagraj</b> najpierw krótki plik MP3, potem utwór z YouTube. Jeśli Windows zapyta o dostęp do sieci, wybierz sieć prywatną.</span></li>
+        <li><span>Włącz amplituner i podłącz go do tej samej sieci domowej co komputer.</span></li>
+        <li><span>W ustawieniach amplitunera wybierz <b>Setup → Network → Network Standby → On</b> oraz <b>DMC Control → Enable</b>.</span></li>
+        <li><span>W Salonie kliknij <b>Szukaj w sieci</b> i wybierz Yamahę jako wyjście. Aplikacja zapamięta amplituner.</span></li>
+        <li><span>Następnym razem zostaw amplituner w trybie czuwania. Otwórz playlistę i kliknij <b>Graj od początku</b>. Salon wybudzi Yamahę i włączy pierwszy utwór.</span></li>
       </ol>
     </div>
   </section>
@@ -112,9 +152,9 @@
     <div class="wrap">
       <h2>Pytania</h2>
       <dl class="faq">
-        <div><dt>Czy potrzebne jest konto albo klucz API?</dt><dd>Nie. Salon czyta publiczne strony YouTube tak jak przeglądarka i nie wymaga logowania.</dd></div>
-        <div><dt>Z jakimi amplitunerami działa?</dt><dd>Z amplitunerami Yamaha obsługującymi odtwarzanie DLNA i Network Standby. Sprawdzono go z RX-V481; inne modele z tymi funkcjami powinny działać. Bez amplitunera Salon gra na laptopie.</dd></div>
-        <div><dt>Co i dokąd wysyła?</dt><dd>Tylko to, o co prosisz: wyszukiwania i odtwarzanie trafiają do YouTube, a strumień dźwięku do Twojego amplitunera. Przeczytaj <a href="/pl/privacy/">politykę prywatności</a>.</dd></div>
+        <div><dt>Czy muszę zakładać konto?</dt><dd>Nie. Publicznych utworów i playlist z YouTube możesz słuchać bez logowania.</dd></div>
+        <div><dt>Jak Salon blokuje reklamy?</dt><dd>Wbudowany uBlock Origin filtruje reklamy z YouTube. Skuteczność zależy od zmian w YouTube i aktualności filtrów.</dd></div>
+        <div><dt>Czy Salon śledzi, czego słucham?</dt><dd>Salon nie wysyła autorowi historii słuchania ani danych o korzystaniu z aplikacji. YouTube otrzymuje zapytania o wyszukiwanie i odtwarzanie oraz Twój adres IP. <a href="/pl/privacy/">Polityka prywatności</a>.</dd></div>
         <div><dt>Jak go odinstalować?</dt><dd>Usuń rozpakowany katalog oraz katalog ustawień <code>Salon</code> (<code>%APPDATA%\Salon</code> w Windows, <code>~/.config/Salon</code> w Linuksie).</dd></div>
         <div><dt>Gdzie jest kod źródłowy?</dt><dd>W serwisie <a href="https://github.com/salon-player/salon">GitHub</a>, na licencji GNU AGPL v3.0. Zgłoszenia i poprawki są mile widziane.</dd></div>
       </dl>
@@ -124,7 +164,7 @@
   <section class="support">
     <div class="wrap">
       <h2>Darmowy i taki zostanie</h2>
-      <p>Bez reklam, płatnych funkcji i subskrypcji. Jeśli Salon umila Ci wieczory, możesz wesprzeć autora.</p>
+      <p>Bez reklam, płatnych funkcji i subskrypcji. Jeśli lubisz słuchać z Salonem, możesz wesprzeć autora.</p>
       <a class="button primary" href="https://suppi.pl/mleczakm">Postaw mi kawę</a>
     </div>
   </section>

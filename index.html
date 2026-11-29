@@ -3,17 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salon – a calm music player for the living room</title>
-<meta name="description" content="Salon finds music on YouTube, keeps a listening queue and plays it on your laptop or streams it to a Yamaha receiver. Free and open source, for Windows and Linux.">
+<title>Salon – ad-free YouTube playlists on your computer or Yamaha</title>
+<meta name="description" content="Play YouTube playlists on your computer speakers or Yamaha receiver. Salon wakes your receiver when you press play. Free for Windows and Linux, with no account or listening telemetry.">
 <link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="canonical" href="https://salon-player.github.io/">
 <link rel="alternate" hreflang="en" href="https://salon-player.github.io/">
 <link rel="alternate" hreflang="pl" href="https://salon-player.github.io/pl/">
 <link rel="alternate" hreflang="x-default" href="https://salon-player.github.io/">
-<meta property="og:title" content="Salon – a calm music player for the living room">
-<meta property="og:description" content="YouTube search, a listening queue with an overview, and streaming to Yamaha receivers.">
-<meta property="og:image" content="https://salon-player.github.io/assets/img/banner.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Salon">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:url" content="https://salon-player.github.io/">
+<meta property="og:title" content="Salon – ad-free YouTube playlists on your computer or Yamaha">
+<meta property="og:description" content="Play YouTube playlists on your computer speakers or Yamaha receiver. Salon wakes your receiver when you press play. Free for Windows and Linux, with no account or listening telemetry.">
+<meta property="og:image" content="https://salon-player.github.io/assets/img/salon-playlists-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Salon music player for Windows and Linux, next to a receiver and speaker.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salon – ad-free YouTube playlists on your computer or Yamaha">
+<meta name="twitter:description" content="Play YouTube playlists on your computer speakers or Yamaha receiver. Salon wakes your receiver when you press play. Free for Windows and Linux, with no account or listening telemetry.">
+<meta name="twitter:image" content="https://salon-player.github.io/assets/img/salon-playlists-en.jpg">
+<meta name="twitter:image:alt" content="Salon music player for Windows and Linux, next to a receiver and speaker.">
+<link rel="apple-touch-icon" href="/assets/img/icon-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://salon-player.github.io/#salon",
+  "name": "Salon",
+  "url": "https://salon-player.github.io/",
+  "description": "Play YouTube playlists on your computer speakers or Yamaha receiver. Salon wakes your receiver when you press play. Free for Windows and Linux, with no account or listening telemetry.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": [
+    "Windows",
+    "Linux"
+  ],
+  "inLanguage": [
+    "en",
+    "pl"
+  ],
+  "image": "https://salon-player.github.io/assets/img/salon-playlists-en.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PLN"
+  },
+  "downloadUrl": "https://github.com/salon-player/salon/releases/latest"
+}
+</script>
 <script>
   // Polish visitors go to the Polish page, unless they chose a language here before.
   try {
@@ -39,46 +80,45 @@
 
 <main>
   <div class="hero wrap">
-    <p class="eyebrow">Free · Open source · Windows and Linux</p>
-    <h1>Calm music for the&nbsp;living room.</h1>
-    <p class="lead">Salon finds music on YouTube, keeps a listening queue and plays it on your laptop or streams it to your Yamaha receiver. Made for classical music, jazz and other unhurried listening.</p>
-    <div class="cta">
-      <a class="button primary" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Download for Windows</a>
-      <a class="button" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Download for Linux</a>
+    <div class="hero-layout">
+      <div>
+        <p class="eyebrow">Free player for Windows and Linux</p>
+        <h1>Your playlists, ad-free.</h1>
+        <p class="lead">Paste a YouTube playlist and play it on your computer speakers. Prefer your Yamaha? After the <a href="#yamaha">one-time setup</a>, click <b>Play from the start</b>. Salon wakes the receiver and plays your playlist through it.</p>
+        <p class="privacy-line">No account. Salon doesn’t track what you play.</p>
+        <div class="cta">
+          <a class="button primary" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Download for Windows</a>
+          <a class="button" href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Download for Linux</a>
+        </div>
+        <p class="release" data-latest="Version {v} · {date} · 64-bit">Latest release on GitHub · 64-bit</p>
+      </div>
+      <img class="hero-photo" src="/assets/img/receiver.webp" width="1200" height="675" fetchpriority="high" alt="">
     </div>
-    <p class="release" data-latest="Version {v} · {date} · 64-bit">Latest release on GitHub · 64-bit</p>
-    <figure class="shot">
-      <img class="for-dark" src="/assets/img/screens/main-en.jpg" width="1600" height="1013" alt="Salon: search results for Chopin nocturnes on the left, the queue with its overview on the right, the playback bar at the bottom">
-      <img class="for-light" src="/assets/img/screens/main-light-en.jpg" width="1600" height="1013" alt="Salon in the light theme">
-      <figcaption>Search on the left, the queue and its overview on the right, playback at the bottom.</figcaption>
-    </figure>
   </div>
 
   <section id="features">
     <div class="wrap">
-      <div class="intro">
-        <h2>Everything for an evening of listening</h2>
-        <p class="muted">No playlists to curate in advance and no ads between movements. Search, queue, listen.</p>
-      </div>
+      <div class="intro"><h2>What plays next? You choose.</h2></div>
       <div class="grid">
-        <div class="card"><h3>Search like a listener</h3><p>Type a composer, a work or a performer. Narrow the results to long forms over 20 minutes, or to whole albums and playlists. A pasted YouTube link opens directly.</p></div>
-        <div class="card"><h3>A queue you can read</h3><p>Every piece shows when it will start. The overview adds the total time, when the evening ends, the longest piece, repeats and which channels the music comes from.</p></div>
-        <div class="card"><h3>Play now, next or later</h3><p>Three buttons on every result. Drag to reorder, shuffle or repeat. The queue and history are still there tomorrow.</p></div>
-        <div class="card"><h3>Your Yamaha, woken up</h3><p>Salon finds the receiver on the home network, wakes it and streams to it over DLNA as one continuous stream, so tracks follow each other without reconnecting.</p></div>
-        <div class="card"><h3>Undisturbed</h3><p>YouTube plays in Salon's own Helium engine with uBlock Origin, in a minimised player window. Your browser and system sound settings stay as they are.</p></div>
-        <div class="card"><h3>Private and portable</h3><p>No account, no telemetry, nothing to install. Unpack and run. Dark, light or automatic theme, in English or Polish.</p></div>
+        <div class="card"><h3>Find a track</h3><p>Search by title or artist, or paste a YouTube link to open a track, album or playlist.</p></div>
+        <div class="card"><h3>Change the order</h3><p>Play a song next, add it to the end or drag it into place. See when each track will start.</p></div>
+        <div class="card"><h3>Keep your queue</h3><p>Close Salon and your queue will be there when you return. Your queue and listening history stay on your computer.</p></div>
       </div>
+      <figure class="shot">
+        <img class="for-dark" src="/assets/img/screens/main-en.jpg" loading="lazy" width="1600" height="1013" alt="Salon showing YouTube search results, the play queue and the selected audio output">
+        <img class="for-light" src="/assets/img/screens/main-light-en.jpg" loading="lazy" width="1600" height="1013" alt="Salon in the light theme">
+      </figure>
     </div>
   </section>
 
   <section>
     <div class="wrap split">
       <div>
-        <h2>Whole albums, in order</h2>
-        <p class="muted">Search for albums and playlists, open one and play it from the start, or add it to the end of the queue. Ideal for suites, symphonies and complete recordings.</p>
+        <h2>Play the whole playlist</h2>
+        <p class="muted">Open a playlist and click <b>Play from the start</b> to hear the tracks in order. Already listening? Choose <b>Add all</b> to queue the playlist after the current tracks.</p>
       </div>
       <figure class="shot" style="margin:0">
-        <img src="/assets/img/screens/album-en.jpg" width="1600" height="1013" alt="An album of Bach cello suites opened in Salon, with Play from the start and Add all buttons" loading="lazy">
+        <img src="/assets/img/screens/album-en.jpg" width="1600" height="1013" alt="Playlist view with Play from the start and Add all buttons" loading="lazy">
       </figure>
     </div>
   </section>
@@ -90,12 +130,12 @@
         <ol class="steps">
           <li><span><b>Download</b> the package for <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Windows-x64.zip">Windows</a> or <a href="https://github.com/salon-player/salon/releases/latest/download/Salon-Linux-x64.tar.gz">Linux</a> and unpack the whole folder.</span></li>
           <li><span><b>Run</b> <code>Salon.exe</code> on Windows or <code>./Salon</code> on Linux. The <code>engine</code> and <code>bridge</code> folders must stay next to it.</span></li>
-          <li><span><b>Search</b> for something to listen to and press Enter. Try it on the laptop speakers first.</span></li>
+          <li><span>Choose <b>Laptop speakers</b> as the output, then search for a song or paste a YouTube playlist link.</span></li>
         </ol>
         <p class="note">Until the Windows build is code-signed, SmartScreen may warn about an unknown app: choose <i>More info</i> and <i>Run anyway</i>. Checksums are in <code>SHA256SUMS.txt</code> next to every <a href="https://github.com/salon-player/salon/releases">release</a>. See the <a href="/code-signing/">code signing policy</a>.</p>
       </div>
       <figure class="shot" style="margin:0">
-        <img src="/assets/img/screens/welcome-en.jpg" width="1600" height="1013" alt="Salon when it starts: a search field with suggestions for a quiet evening" loading="lazy">
+        <img src="/assets/img/screens/welcome-en.jpg" width="1600" height="1013" alt="Search field on the Salon start screen" loading="lazy">
       </figure>
     </div>
   </section>
@@ -103,14 +143,14 @@
   <section id="yamaha">
     <div class="wrap">
       <div class="intro">
-        <h2>Connecting a Yamaha receiver</h2>
-        <p class="muted">Salon was tested with the RX-V481 and talks to the receiver over DLNA, the way the manual describes.</p>
+        <h2>Set up your Yamaha once</h2>
+        <p class="muted">Salon can wake a Yamaha receiver that supports DLNA playback and Network Standby. Tested with the RX-V481.</p>
       </div>
       <ol class="steps">
-        <li><span><b>Same network.</b> Connect the laptop and the receiver to the same home network.</span></li>
-        <li><span><b>On the receiver</b> enable <i>Setup → Network → Network Standby → On</i> and <i>DMC Control → Enable</i>.</span></li>
-        <li><span><b>Search the network</b> in Salon with the receiver switched on, and choose it as the output. Salon remembers it and wakes it up next time.</span></li>
-        <li><span><b>Play</b> a short MP3 file first, then a piece from YouTube. If Windows asks about network access, choose the private network.</span></li>
+        <li><span>Switch on the receiver and connect it to the same home network as your computer.</span></li>
+        <li><span>On the receiver, set <b>Setup → Network → Network Standby → On</b> and <b>DMC Control → Enable</b>.</span></li>
+        <li><span>In Salon, click <b>Search network</b> and select your Yamaha as the output. Salon remembers the receiver.</span></li>
+        <li><span>Next time, leave the receiver in standby. Open a playlist and click <b>Play from the start</b>. Salon wakes the Yamaha and starts the first track.</span></li>
       </ol>
     </div>
   </section>
@@ -119,9 +159,9 @@
     <div class="wrap">
       <h2>Questions</h2>
       <dl class="faq">
-        <div><dt>Does it need an account or an API key?</dt><dd>No. Salon reads public YouTube pages like a browser does and needs no sign-in.</dd></div>
-        <div><dt>Which receivers work?</dt><dd>Yamaha receivers with DLNA playback and network standby. It was tested with the RX-V481; other models with the same features should work. Without a receiver, Salon plays on the laptop.</dd></div>
-        <div><dt>What does it send where?</dt><dd>Only what you ask for: searches and playback go to YouTube, and the audio stream goes to your receiver. Read the <a href="/privacy/">privacy policy</a>.</dd></div>
+        <div><dt>Do I need an account?</dt><dd>No. You can play public YouTube tracks and playlists without signing in.</dd></div>
+        <div><dt>How does Salon block ads?</dt><dd>Salon includes uBlock Origin to filter YouTube ads. How well it works depends on YouTube and the current filters.</dd></div>
+        <div><dt>Does Salon track my listening?</dt><dd>Salon sends no listening history or telemetry to its author. YouTube receives your searches and playback requests, including your IP address. <a href="/privacy/">Privacy policy</a>.</dd></div>
         <div><dt>How do I uninstall it?</dt><dd>Delete the unpacked folder and the <code>Salon</code> settings folder (<code>%APPDATA%\Salon</code> on Windows, <code>~/.config/Salon</code> on Linux).</dd></div>
         <div><dt>Where is the source code?</dt><dd>On <a href="https://github.com/salon-player/salon">GitHub</a>, under the GNU AGPL v3.0. Issues and pull requests are welcome.</dd></div>
       </dl>
@@ -131,7 +171,7 @@
   <section class="support">
     <div class="wrap">
       <h2>Free, and staying free</h2>
-      <p>No ads, no paid features, no subscriptions. If Salon makes your evenings nicer, you can support the author.</p>
+      <p>No ads, no paid features, no subscriptions. If you enjoy Salon, you can support its author.</p>
       <a class="button primary" href="https://suppi.pl/mleczakm">Buy me a coffee</a>
     </div>
   </section>
