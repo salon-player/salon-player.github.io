@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności – Salon</title>
+<meta name="description" content="Z czym łączy się Salon i co zapisuje.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="https://salon-player.github.io/pl/privacy/">
+<link rel="alternate" hreflang="en" href="https://salon-player.github.io/privacy/">
+<link rel="alternate" hreflang="pl" href="https://salon-player.github.io/pl/privacy/">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/pl/"><img src="/assets/img/icon.svg" alt="">Salon</a>
+    <a class="pill" href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a>
+    <button class="pill" id="theme" type="button">◐ automatyczny</button>
+  </div>
+</header>
+<main class="wrap article">
+<p class="eyebrow">Ostatnia aktualizacja: 29 listopada 2026</p>
+<h1>Polityka prywatności</h1>
+<p>Salon nie ma telemetrii, kont ani własnego serwera. Autor nie zbiera, nie otrzymuje i nie przechowuje żadnych danych o Tobie ani o tym, czego słuchasz.</p>
+<h2>Z czym łączy się Salon</h2>
+<p>Salon łączy się z innymi systemami tylko po to, by zrobić to, o co prosisz:</p>
+<ul>
+  <li><b>YouTube</b> (<code>youtube.com</code>, <code>ytimg.com</code>): gdy wyszukujesz, otwierasz playlistę, oglądasz miniatury albo odtwarzasz utwór. YouTube otrzymuje te zapytania jak od każdej przeglądarki, razem z Twoim adresem IP, na zasadach <a href="https://policies.google.com/privacy?hl=pl">polityki prywatności Google</a>.</li>
+  <li><b>Twoja sieć domowa</b>: gdy szukasz amplitunerów (SSDP) i gdy grasz na wybranym amplitunerze: Salon go wybudza, wysyła mu polecenia DLNA i udostępnia mu strumień dźwięku. Salon sam przeszukuje sieć tylko przy pierwszym uruchomieniu, gdy nie zapisano jeszcze żadnego amplitunera.</li>
+  <li><b>Dołączony silnik</b>: Salon działa w silniku przeglądarki <a href="https://github.com/imputnet/helium">Helium</a> z komponentem uBlock Origin, we własnym profilu. Mogą one samodzielnie pobierać aktualizacje list filtrów i komponentów; zasady prywatności opisuje projekt Helium.</li>
+</ul>
+<h2>Dane zapisywane na komputerze</h2>
+<p>Wybrany amplituner, kolejka, historia, ostatnie wyszukiwania i motyw są zapisywane wyłącznie na Twoim komputerze, w katalogu ustawień <code>Salon</code> (<code>%APPDATA%\Salon</code> w Windows, <code>~/.config/Salon</code> w Linuksie), razem z profilem silnika. Usunięcie tego katalogu je kasuje.</p>
+<h2>Ta strona</h2>
+<p>Strona jest hostowana w GitHub Pages, które mogą rejestrować odwiedziny zgodnie z <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">zasadami prywatności GitHub</a>. Nie używa ciasteczek ani analityki. Pobiera z GitHub numer najnowszego wydania i zapamiętuje w przeglądarce Twój motyw i język.</p>
+<h2>Kontakt</h2>
+<p>Pytania o prywatność: utwórz zgłoszenie w <a href="https://github.com/salon-player/salon/issues">repozytorium Salonu</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/salon-player/salon">Kod źródłowy</a>
+      <a href="https://github.com/salon-player/salon/releases">Wydania</a>
+      <a href="/pl/privacy/">Polityka prywatności</a>
+      <a href="/pl/code-signing/">Code signing policy</a>
+      <a href="https://suppi.pl/mleczakm">Wesprzyj autora</a>
+    </div>
+    <p>Salon jest wolnym oprogramowaniem na licencji <a href="https://github.com/salon-player/salon/blob/main/LICENSE">GNU AGPL v3.0</a>.</p>
+    <p>Yamaha jest znakiem towarowym Yamaha Corporation. Salon jest niezależnym projektem, niezwiązanym z firmą Yamaha ani z YouTube.</p>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

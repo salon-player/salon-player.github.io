@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code signing policy – Salon</title>
+<meta name="description" content="How Salon releases for Windows are signed.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="https://salon-player.github.io/code-signing/">
+<link rel="alternate" hreflang="en" href="https://salon-player.github.io/code-signing/">
+<link rel="alternate" hreflang="pl" href="https://salon-player.github.io/pl/code-signing/">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/assets/img/icon.svg" alt="">Salon</a>
+    <a class="pill" href="/pl/code-signing/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <button class="pill" id="theme" type="button">◐ automatic</button>
+  </div>
+</header>
+<main class="wrap article">
+<h1>Code signing policy</h1>
+<p>Free code signing provided by <a href="https://about.signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</p>
+<p>The signing of Windows releases through SignPath Foundation is being set up. Until it is in place, Windows builds are unsigned; every release lists SHA-256 checksums in <code>SHA256SUMS.txt</code>.</p>
+<h2>What is signed</h2>
+<ul>
+  <li>Only <code>Salon.exe</code> built by the <a href="https://github.com/salon-player/salon/actions/workflows/build.yml">GitHub Actions workflow</a> of the <a href="https://github.com/salon-player/salon">salon-player/salon</a> repository, from the source code in that repository.</li>
+  <li>The bundled engine files (Helium, Chromium, uBlock Origin) are upstream binaries and keep their publisher's own signatures.</li>
+  <li>Every release is approved manually by an approver before it is signed.</li>
+</ul>
+<h2>Team roles</h2>
+<ul>
+  <li>Committers and reviewers: <a href="https://github.com/mleczakm">Michał Mleczko</a></li>
+  <li>Approvers: <a href="https://github.com/mleczakm">Michał Mleczko</a></li>
+</ul>
+<p>All team members use multi-factor authentication on GitHub and SignPath. Changes from people outside the team are reviewed before they are merged.</p>
+<h2>Privacy</h2>
+<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. The details are in the <a href="/privacy/">privacy policy</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/salon-player/salon">Source code</a>
+      <a href="https://github.com/salon-player/salon/releases">Releases</a>
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/code-signing/">Code signing policy</a>
+      <a href="https://suppi.pl/mleczakm">Support the author</a>
+    </div>
+    <p>Salon is free software under the <a href="https://github.com/salon-player/salon/blob/main/LICENSE">GNU AGPL v3.0</a>.</p>
+    <p>Yamaha is a trademark of Yamaha Corporation. Salon is an independent project, not affiliated with or endorsed by Yamaha or YouTube.</p>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

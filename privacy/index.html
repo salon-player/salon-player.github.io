@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – Salon</title>
+<meta name="description" content="What Salon connects to and what it stores.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="https://salon-player.github.io/privacy/">
+<link rel="alternate" hreflang="en" href="https://salon-player.github.io/privacy/">
+<link rel="alternate" hreflang="pl" href="https://salon-player.github.io/pl/privacy/">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/assets/img/icon.svg" alt="">Salon</a>
+    <a class="pill" href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+    <button class="pill" id="theme" type="button">◐ automatic</button>
+  </div>
+</header>
+<main class="wrap article">
+<p class="eyebrow">Last updated: 29 November 2026</p>
+<h1>Privacy policy</h1>
+<p>Salon has no telemetry, no accounts and no server of its own. The author does not collect, receive or store any data about you or about what you listen to.</p>
+<h2>Connections Salon makes</h2>
+<p>Salon connects to other systems only to do what you ask:</p>
+<ul>
+  <li><b>YouTube</b> (<code>youtube.com</code>, <code>ytimg.com</code>): when you search, open a playlist, see thumbnails or play a piece. YouTube receives these requests as from any web browser, together with your IP address, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+  <li><b>Your home network</b>: when you search for receivers (SSDP), and when you play to the chosen receiver: Salon wakes it up, sends it DLNA commands and serves it the audio stream. Salon searches the network by itself only on the first start, when no receiver has been saved yet.</li>
+  <li><b>The bundled engine</b>: Salon runs on the <a href="https://github.com/imputnet/helium">Helium</a> browser engine with its uBlock Origin component, in a profile of its own. They may download filter list and component updates by themselves; see Helium for its privacy practices.</li>
+</ul>
+<h2>Data stored on your computer</h2>
+<p>The chosen receiver, the queue, the history, recent searches and the theme are stored only on your computer, in the settings folder <code>Salon</code> (<code>%APPDATA%\Salon</code> on Windows, <code>~/.config/Salon</code> on Linux), together with the engine's profile. Deleting that folder removes them.</p>
+<h2>This website</h2>
+<p>This site is hosted on GitHub Pages, which may log visits under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. It uses no cookies and no analytics. It asks GitHub for the number of the latest release and remembers your theme and language in your browser.</p>
+<h2>Contact</h2>
+<p>Questions about privacy: open an issue in the <a href="https://github.com/salon-player/salon/issues">Salon repository</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/salon-player/salon">Source code</a>
+      <a href="https://github.com/salon-player/salon/releases">Releases</a>
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/code-signing/">Code signing policy</a>
+      <a href="https://suppi.pl/mleczakm">Support the author</a>
+    </div>
+    <p>Salon is free software under the <a href="https://github.com/salon-player/salon/blob/main/LICENSE">GNU AGPL v3.0</a>.</p>
+    <p>Yamaha is a trademark of Yamaha Corporation. Salon is an independent project, not affiliated with or endorsed by Yamaha or YouTube.</p>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

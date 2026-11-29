@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salon-player.github.io/sitemap.xml

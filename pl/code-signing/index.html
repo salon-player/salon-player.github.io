@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code signing policy – Salon</title>
+<meta name="description" content="Jak są podpisywane wydania Salonu dla Windows.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="canonical" href="https://salon-player.github.io/pl/code-signing/">
+<link rel="alternate" hreflang="en" href="https://salon-player.github.io/code-signing/">
+<link rel="alternate" hreflang="pl" href="https://salon-player.github.io/pl/code-signing/">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/pl/"><img src="/assets/img/icon.svg" alt="">Salon</a>
+    <a class="pill" href="/code-signing/" hreflang="en" lang="en" data-lang="en">English</a>
+    <button class="pill" id="theme" type="button">◐ automatyczny</button>
+  </div>
+</header>
+<main class="wrap article">
+<h1>Code signing policy</h1>
+<p lang="en">Free code signing provided by <a href="https://about.signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</p>
+<p>Bezpłatne podpisywanie kodu zapewnia SignPath.io, a certyfikat wystawia SignPath Foundation. Podpisywanie wydań dla Windows przez SignPath Foundation jest w trakcie uruchamiania. Do tego czasu wersje dla Windows nie są podpisane; każde wydanie zawiera sumy SHA-256 w pliku <code>SHA256SUMS.txt</code>.</p>
+<h2>Co jest podpisywane</h2>
+<ul>
+  <li>Wyłącznie plik <code>Salon.exe</code> zbudowany przez <a href="https://github.com/salon-player/salon/actions/workflows/build.yml">workflow GitHub Actions</a> repozytorium <a href="https://github.com/salon-player/salon">salon-player/salon</a> z kodu źródłowego tego repozytorium.</li>
+  <li>Pliki dołączonego silnika (Helium, Chromium, uBlock Origin) pochodzą od ich wydawców i zachowują ich własne podpisy.</li>
+  <li>Każde wydanie przed podpisaniem zatwierdza ręcznie osoba z rolą zatwierdzającego.</li>
+</ul>
+<h2>Role w zespole</h2>
+<ul>
+  <li>Autorzy zmian i recenzenci (committers and reviewers): <a href="https://github.com/mleczakm">Michał Mleczko</a></li>
+  <li>Zatwierdzający (approvers): <a href="https://github.com/mleczakm">Michał Mleczko</a></li>
+</ul>
+<p>Wszyscy członkowie zespołu używają uwierzytelniania wieloskładnikowego w GitHub i SignPath. Zmiany od osób spoza zespołu są recenzowane przed scaleniem.</p>
+<h2>Prywatność</h2>
+<p>Program nie przesyła żadnych informacji do innych systemów sieciowych, chyba że wyraźnie zażąda tego użytkownik albo osoba, która go instaluje lub obsługuje. Szczegóły zawiera <a href="/pl/privacy/">polityka prywatności</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/salon-player/salon">Kod źródłowy</a>
+      <a href="https://github.com/salon-player/salon/releases">Wydania</a>
+      <a href="/pl/privacy/">Polityka prywatności</a>
+      <a href="/pl/code-signing/">Code signing policy</a>
+      <a href="https://suppi.pl/mleczakm">Wesprzyj autora</a>
+    </div>
+    <p>Salon jest wolnym oprogramowaniem na licencji <a href="https://github.com/salon-player/salon/blob/main/LICENSE">GNU AGPL v3.0</a>.</p>
+    <p>Yamaha jest znakiem towarowym Yamaha Corporation. Salon jest niezależnym projektem, niezwiązanym z firmą Yamaha ani z YouTube.</p>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>
